@@ -8,3 +8,4 @@ branch_structure.json
 .gitignore
 
 .pilot-build/
+config.bat
