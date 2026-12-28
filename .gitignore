@@ -6,3 +6,4 @@ dist
 .codex-temp
 branch_structure.json
 .gitignore
+config.bat
