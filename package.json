@@ -7,10 +7,10 @@
     "node": "22.x"
   },
   "scripts": {
-    "dev": "node initiate && vite",
+    "dev": "node init && node initiate && vite",
     "lint": "tsc -p tsconfig.json --noEmit",
     "typecheck": "tsc -p tsconfig.json --noEmit",
-    "build": "node initiate && vite build",
+    "build": "node init && node initiate && vite build",
     "preview": "vite preview"
   },
   "dependencies": {
